@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="1200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="1200" fill="#f0f0f0"/>
+  <rect x="10" y="10" width="780" height="1180" fill="none" stroke="#333" stroke-width="2"/>
+  <text x="400" y="600" font-family="Arial, sans-serif" font-size="48" text-anchor="middle" fill="#333">
+    示例漫画 1 - Ch1 - P5
+  </text>
+</svg>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="1200" xmlns="http://www.w3.org/2000/svg">
+  <!-- 背景渐变 -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#dcfce7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4ade80;stop-opacity:0.3" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1200" fill="url(#bgGradient)"/>
+  
+  <!-- 边框 -->
+  <rect x="20" y="20" width="760" height="1160" fill="none" stroke="#22c55e" stroke-width="4" rx="15"/>
+  
+  <!-- 顶部装饰条 -->
+  <rect x="20" y="20" width="760" height="100" fill="#22c55e" opacity="0.1" rx="15"/>
+  
+  <!-- 分类标签 -->
+  <rect x="50" y="50" width="150" height="50" fill="#22c55e" rx="25"/>
+  <text x="125" y="80" font-family="Arial, sans-serif" font-size="20" text-anchor="middle" fill="white" font-weight="bold">
+    日常
+  </text>
+  
+  <!-- 标题 -->
+  <text x="400" y="500" font-family="Arial, sans-serif" font-size="56" text-anchor="middle" fill="#14532d" font-weight="bold">
+    活活物语
+  </text>
+  
+  <!-- 章节信息 -->
+  <text x="400" y="600" font-family="Arial, sans-serif" font-size="36" text-anchor="middle" fill="#14532d">
+    第 2 章
+  </text>
+  
+  <!-- 页码 -->
+  <text x="400" y="660" font-family="Arial, sans-serif" font-size="28" text-anchor="middle" fill="#4ade80">
+    第 4 页
+  </text>
+  
+  <!-- 底部装饰 -->
+  <circle cx="100" cy="1100" r="50" fill="#4ade80" opacity="0.2"/>
+  <circle cx="700" cy="1100" r="30" fill="#22c55e" opacity="0.3"/>
+  <rect x="50" y="1120" width="700" height="2" fill="#22c55e" opacity="0.2"/>
+  
+  <!-- 装饰图案 -->
+  <g opacity="0.1">
+    <circle cx="650" cy="150" r="80" fill="#22c55e"/>
+    <rect x="60" y="750" width="100" height="100" fill="#4ade80" transform="rotate(45 110 800)"/>
+  </g>
+</svg>
